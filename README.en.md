@@ -6,17 +6,19 @@ T3 Monitor is a standalone macOS menu bar app that lets you follow T3 Code tasks
 
 ## Screenshots
 
+These screenshots use English labels for illustration. The released app uses Simplified Chinese.
+
 | Dynamic Island · Approval needed | Dynamic Island · Task completed |
 | :---: | :---: |
-| ![An orange alert asks for approval to update project dependencies](docs/screenshots/approval.png) | ![A green checkmark confirms that the dark mode colors have been fixed](docs/screenshots/completed.png) |
+| ![An orange alert asks for approval to update project dependencies](docs/screenshots/en/approval.png) | ![A green checkmark confirms that the dark mode colors have been fixed](docs/screenshots/en/completed.png) |
 
 | Floating panel · Tasks by status | Menu bar · Progress and display settings |
 | :---: | :---: |
-| ![The light floating panel groups tasks by pending approval, pending input, running, and completed](docs/screenshots/panel.png) | ![The dark menu bar panel shows task progress and the Dynamic Island mode switch](docs/screenshots/menu.png) |
+| ![The light floating panel groups tasks by pending approval, pending input, running, and completed](docs/screenshots/en/panel.png) | ![The dark menu bar panel shows task progress and the Dynamic Island mode switch](docs/screenshots/en/menu.png) |
 
 ## Usage
 
-Launch T3 Monitor and click its menu bar icon to see your tasks. The floating panel appears by default. The app interface is in Simplified Chinese. To switch to **Dynamic Island mode**, turn on **灵动岛模式** in the menu bar panel.
+Launch T3 Monitor and click its menu bar icon to see your tasks. The floating panel appears by default. To switch to **Dynamic Island mode**, turn on **灵动岛模式** in the menu bar panel.
 
 - **Dynamic Island** shows task status at the top of the screen. Hover over it to expand the list. Click the header to open T3 Code or select a task to go straight to its thread.
 - **Approval alerts** take priority and collapse after about three seconds. An orange indicator stays visible while approval is pending. A new request triggers another alert, even for the same task. You approve or decline requests in T3 Code.
